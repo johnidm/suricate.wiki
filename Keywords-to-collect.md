@@ -10,3 +10,5 @@ Joao Doria
 Greve caminhoneiros
 - GreveDosCaminhoneiros, somostodoscaminhoneiros, EuApoioAGreveDosCaminhoneiros, AvanteCaminhoneiros, Caminhoneiros, AumentoCombustivelNao
 
+Intervenção Militar:
+- IntervençãoMilitar, INTERVENÇÃOMILITARJÁ, REGIMEMILITAR 
